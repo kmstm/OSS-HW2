@@ -1,3 +1,3 @@
 project: oss-hw2-1251
 owner: kimminseo
-status: draft
+status: main-kimminseo
